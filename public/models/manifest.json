@@ -1,0 +1,4 @@
+{
+  "$comment": "Set \"guitar\" to the GLB file name in this folder (e.g. \"guitar.glb\") to replace the procedural placeholder. null = use placeholder.",
+  "guitar": null
+}

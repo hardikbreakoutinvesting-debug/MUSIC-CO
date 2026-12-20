@@ -1,0 +1,75 @@
+/**
+ * Product and category photography (files in /public/photos).
+ * These are freely licensed stand-in photos (see /credits). Replace them with
+ * the client's own product photos: keep the keys, change the paths.
+ */
+export const PRODUCT_IMAGES: Record<string, string> = {
+  'meridian-s1': '/photos/p-meridian-s1.jpg',
+  'meridian-t2': '/photos/p-meridian-t2.jpg',
+  'meridian-jr': '/photos/p-meridian-jr.jpg',
+  'cascade-a1': '/photos/p-cascade-a1.jpg',
+  'cascade-a3': '/photos/p-cascade-a3.jpg',
+  'undertow-b4': '/photos/p-undertow-b4.jpg',
+  'nocturne-u1': '/photos/p-nocturne-u1.jpg',
+  'nocturne-u3': '/photos/p-nocturne-u3.jpg',
+  'aria-g2': '/photos/p-aria-g2.jpg',
+  'aria-g5': '/photos/p-aria-g5.jpg',
+  'lumen-dp9': '/photos/p-lumen-dp9.jpg',
+  'lumen-dp5': '/photos/p-lumen-dp5.jpg',
+  'polaris-8': '/photos/p-polaris-8.jpg',
+  'tide-mono': '/photos/p-tide-mono.jpg',
+  'halo-fm': '/photos/p-halo-fm.jpg',
+  'stage-88': '/photos/p-stage-88.jpg',
+  'orbit-61': '/photos/p-orbit-61.jpg',
+  'drift-49': '/photos/p-drift-49.jpg',
+  'tempest-5': '/photos/p-tempest-5.jpg',
+  'tempest-4': '/photos/p-tempest-4.jpg',
+  'forge-snare': '/photos/p-forge-snare.jpg',
+  'ember-ride': '/photos/p-ember-ride.jpg',
+  'ember-hats': '/photos/p-ember-hats.jpg',
+  'noir-cajon': '/photos/p-noir-cajon.jpg',
+  'atelier-violin': '/photos/p-atelier-violin.jpg',
+  'maestro-violin': '/photos/p-maestro-violin.jpg',
+  'atelier-viola': '/photos/p-atelier-viola.jpg',
+  'atelier-cello': '/photos/p-atelier-cello.jpg',
+  'atelier-bass': '/photos/p-atelier-bass.jpg',
+  'carbon-bow': '/photos/p-carbon-bow.jpg',
+  'velvet-alto': '/photos/p-velvet-alto.jpg',
+  'velvet-tenor': '/photos/p-velvet-tenor.jpg',
+  'aurora-trumpet': '/photos/p-aurora-trumpet.jpg',
+  'aurora-flugel': '/photos/p-aurora-flugel.jpg',
+  'solstice-flute': '/photos/p-solstice-flute.jpg',
+  'grenadilla-clarinet': '/photos/p-grenadilla-clarinet.jpg',
+  'capsule-one': '/photos/p-capsule-one.jpg',
+  'capsule-r': '/photos/p-capsule-r.jpg',
+  'horizon-m5': '/photos/p-horizon-m5.jpg',
+  'horizon-m8': '/photos/p-horizon-m8.jpg',
+  'bridge-2': '/photos/p-bridge-2.jpg',
+  'bridge-8': '/photos/p-bridge-8.jpg',
+  'monitor-headphones': '/photos/p-monitor-headphones.jpg',
+  'voyager-case': '/photos/p-voyager-case.jpg',
+  'nomad-gig-bag': '/photos/p-nomad-gig-bag.jpg',
+  'braided-cable': '/photos/p-braided-cable.jpg',
+  'atelier-stand': '/photos/p-atelier-stand.jpg',
+  'care-kit': '/photos/p-care-kit.jpg',
+};
+
+export const CATEGORY_IMAGES: Record<string, string> = {
+  guitars: '/photos/cat-guitars.jpg',
+  pianos: '/photos/cat-pianos.jpg',
+  keyboards: '/photos/cat-keyboards.jpg',
+  drums: '/photos/cat-drums.jpg',
+  strings: '/photos/cat-strings.jpg',
+  wind: '/photos/cat-wind.jpg',
+  studio: '/photos/cat-studio.jpg',
+  accessories: '/photos/cat-accessories.jpg',
+};
+
+/** Home page banners. */
+export const HOME_IMAGES: Partial<Record<'sale' | 'pianos' | 'guitar' | 'studio' | 'accessories', string>> = {
+  sale: '/photos/home-sale.jpg',
+  pianos: '/photos/home-pianos.jpg',
+  guitar: '/photos/home-guitar.jpg',
+  studio: '/photos/home-studio.jpg',
+  accessories: '/photos/home-accessories.jpg',
+};
